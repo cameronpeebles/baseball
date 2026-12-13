@@ -1087,7 +1087,7 @@
             "teamId": "7owlmroxmiytz3cs"
           },
           {
-            "content": "29"
+            "content": "30"
           },
           {
             "content": "TB 3<br/>@PHI 7 F",
@@ -2280,10 +2280,6 @@
           "id": "ALL"
         },
         {
-          "name": "Sat Dec 12",
-          "id": "2026-12-12"
-        },
-        {
           "name": "Sun Dec 13",
           "id": "2026-12-13"
         },
@@ -2398,6 +2394,10 @@
         {
           "name": "Sun Jan 10",
           "id": "2027-01-10"
+        },
+        {
+          "name": "Mon Jan 11",
+          "id": "2027-01-11"
         }
       ],
       "displayedSeasonOrProjections": [
@@ -3806,7 +3806,7 @@
           "sortKey": "SCORE",
           "sortType": "SCORE",
           "name": "Formula assessing player value tailored to your league settings, used for comparing players",
-          "shortName": "Score",
+          "shortName": "SCORE",
           "key": "score"
         },
         {
@@ -4009,7 +4009,7 @@
     "sortOptions": [
       {
         "object2": "SCORE",
-        "object1": "Score"
+        "object1": "SCORE"
       },
       {
         "object2": "SC_0220#-1",
