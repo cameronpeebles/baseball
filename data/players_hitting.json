@@ -382,6 +382,10 @@
           "team": false,
           "icons": [
             {
+              "tooltip": "Free Agent",
+              "typeId": "3"
+            },
+            {
               "tooltip": "Dec 3, 9:55 AM: Arozarena did not sign with a team...",
               "typeId": "8"
             }
@@ -1359,12 +1363,6 @@
           "defaultPosId": "002",
           "posShortNames": "1B",
           "team": false,
-          "icons": [
-            {
-              "tooltip": "Nov 17, 9:30 PM: Alonso was awarded the American League...",
-              "typeId": "8"
-            }
-          ],
           "rookie": false,
           "minorsEligible": false,
           "posIds": [
@@ -1982,10 +1980,6 @@
           "id": "ALL"
         },
         {
-          "name": "Thu Dec 17",
-          "id": "2026-12-17"
-        },
-        {
           "name": "Fri Dec 18",
           "id": "2026-12-18"
         },
@@ -2100,6 +2094,10 @@
         {
           "name": "Fri Jan 15",
           "id": "2027-01-15"
+        },
+        {
+          "name": "Sat Jan 16",
+          "id": "2027-01-16"
         }
       ],
       "displayedSeasonOrProjections": [
