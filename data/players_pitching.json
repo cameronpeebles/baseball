@@ -10,6 +10,112 @@
     "statsTable": [
       {
         "scorer": {
+          "teamName": "LA Dodgers",
+          "urlName": "shohei-ohtani",
+          "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs02yc4_96_13.png",
+          "scorerId": "02yc4",
+          "rank": 1,
+          "posIdsNoFlex": [
+            "014",
+            "017"
+          ],
+          "defaultPosId": "015",
+          "posShortNames": "UT,SP",
+          "team": false,
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "014",
+            "017"
+          ],
+          "teamId": "10280",
+          "name": "Shohei Ohtani",
+          "teamShortName": "LAD",
+          "shortName": "S. Ohtani"
+        },
+        "multiPositions": "UT,P",
+        "cells": [
+          {
+            "content": "1"
+          },
+          {
+            "content": "WOO",
+            "toolTip": "The Ronnie Woo-Woos",
+            "teamId": "r7wbtddcmiytz3cs"
+          },
+          {
+            "content": "32"
+          },
+          {
+            "content": "LAD 5<br/>@SF 1 F",
+            "eventId": "06ioq"
+          },
+          {
+            "content": "151.7"
+          },
+          {
+            "content": "100%"
+          },
+          {
+            "content": "0%"
+          },
+          {
+            "content": "85.2"
+          },
+          {
+            "content": "1.79"
+          },
+          {
+            "content": "0.946"
+          },
+          {
+            "content": "95"
+          },
+          {
+            "content": "8"
+          },
+          {
+            "content": "0.0"
+          },
+          {
+            "content": "144"
+          },
+          {
+            "content": "523"
+          },
+          {
+            "content": "89"
+          },
+          {
+            "content": "81"
+          },
+          {
+            "content": "30"
+          },
+          {
+            "content": "11"
+          },
+          {
+            "content": ".275"
+          },
+          {
+            "content": "133"
+          }
+        ],
+        "actions": [
+          {
+            "typeId": "4"
+          },
+          {
+            "typeId": "5"
+          },
+          {
+            "typeId": "7"
+          }
+        ]
+      },
+      {
+        "scorer": {
           "teamName": "San Diego",
           "urlName": "mason-miller",
           "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05ucd_96_6.png",
@@ -123,7 +229,7 @@
           "urlName": "jacob-misiorowski",
           "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs061yu_96_2.png",
           "scorerId": "061yu",
-          "rank": 3,
+          "rank": 4,
           "posIdsNoFlex": [
             "017"
           ],
@@ -142,7 +248,7 @@
         },
         "cells": [
           {
-            "content": "3"
+            "content": "4"
           },
           {
             "content": "BUF-FEDS",
@@ -158,7 +264,7 @@
             "eventId": "06kej"
           },
           {
-            "content": "99.97"
+            "content": "100"
           },
           {
             "content": "100%"
@@ -227,7 +333,7 @@
           "urlName": "cade-smith",
           "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04eor_96_3.png",
           "scorerId": "04eor",
-          "rank": 4,
+          "rank": 5,
           "posIdsNoFlex": [
             "017"
           ],
@@ -246,7 +352,7 @@
         },
         "cells": [
           {
-            "content": "4"
+            "content": "5"
           },
           {
             "content": "REL",
@@ -261,7 +367,7 @@
             "eventId": "06j9a"
           },
           {
-            "content": "99.21"
+            "content": "99.22"
           },
           {
             "content": "100%"
@@ -327,7 +433,7 @@
           "urlName": "cristopher-sanchez",
           "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs052c8_96_8.png",
           "scorerId": "052c8",
-          "rank": 5,
+          "rank": 6,
           "posIdsNoFlex": [
             "017"
           ],
@@ -346,7 +452,7 @@
         },
         "cells": [
           {
-            "content": "5"
+            "content": "6"
           },
           {
             "content": "REL",
@@ -427,7 +533,7 @@
           "urlName": "drew-rasmussen",
           "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04eee_96_9.png",
           "scorerId": "04eee",
-          "rank": 6,
+          "rank": 7,
           "posIdsNoFlex": [
             "017"
           ],
@@ -452,7 +558,7 @@
         },
         "cells": [
           {
-            "content": "6"
+            "content": "7"
           },
           {
             "content": "BUF-FEDS",
@@ -467,7 +573,7 @@
             "eventId": "06j1p"
           },
           {
-            "content": "97.09"
+            "content": "97.13"
           },
           {
             "content": "100%"
@@ -536,7 +642,7 @@
           "urlName": "cam-schlittler",
           "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05u6q_96_2.png",
           "scorerId": "05u6q",
-          "rank": 7,
+          "rank": 8,
           "posIdsNoFlex": [
             "017"
           ],
@@ -555,7 +661,7 @@
         },
         "cells": [
           {
-            "content": "7"
+            "content": "8"
           },
           {
             "content": "TBS",
@@ -569,7 +675,7 @@
             "content": ""
           },
           {
-            "content": "96.83"
+            "content": "96.86"
           },
           {
             "content": "100%"
@@ -638,7 +744,7 @@
           "urlName": "jesus-luzardo",
           "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs041r1_96_9.png",
           "scorerId": "041r1",
-          "rank": 8,
+          "rank": 9,
           "posIdsNoFlex": [
             "017"
           ],
@@ -657,7 +763,7 @@
         },
         "cells": [
           {
-            "content": "8"
+            "content": "9"
           },
           {
             "content": "BUF-FEDS",
@@ -672,7 +778,7 @@
             "eventId": "06j1p"
           },
           {
-            "content": "95.94"
+            "content": "95.97"
           },
           {
             "content": "98%"
@@ -742,7 +848,7 @@
           "urlName": "sonny-gray",
           "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs0260v_96_17.png",
           "scorerId": "0260v",
-          "rank": 9,
+          "rank": 10,
           "posIdsNoFlex": [
             "017"
           ],
@@ -761,7 +867,7 @@
         },
         "cells": [
           {
-            "content": "9"
+            "content": "10"
           },
           {
             "content": "Coover's",
@@ -776,7 +882,7 @@
             "eventId": "06jyx"
           },
           {
-            "content": "95.85"
+            "content": "95.87"
           },
           {
             "content": "99%"
@@ -845,7 +951,7 @@
           "urlName": "chris-sale",
           "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs01uca_96_17.png",
           "scorerId": "01uca",
-          "rank": 10,
+          "rank": 11,
           "posIdsNoFlex": [
             "017"
           ],
@@ -864,7 +970,7 @@
         },
         "cells": [
           {
-            "content": "10"
+            "content": "11"
           },
           {
             "content": "G.O.A.T.",
@@ -879,7 +985,7 @@
             "eventId": "06k7i"
           },
           {
-            "content": "95.76"
+            "content": "95.79"
           },
           {
             "content": "100%"
@@ -948,7 +1054,7 @@
           "urlName": "louis-varland",
           "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs051bm_96_3.png",
           "scorerId": "051bm",
-          "rank": 11,
+          "rank": 12,
           "posIdsNoFlex": [
             "017"
           ],
@@ -967,7 +1073,7 @@
         },
         "cells": [
           {
-            "content": "11"
+            "content": "12"
           },
           {
             "content": "BATS",
@@ -982,7 +1088,7 @@
             "eventId": "06jls"
           },
           {
-            "content": "95.32"
+            "content": "95.38"
           },
           {
             "content": "92%"
@@ -1052,7 +1158,7 @@
           "urlName": "yoshinobu-yamamoto",
           "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05r8n_96_3.png",
           "scorerId": "05r8n",
-          "rank": 12,
+          "rank": 13,
           "posIdsNoFlex": [
             "017"
           ],
@@ -1071,7 +1177,7 @@
         },
         "cells": [
           {
-            "content": "12"
+            "content": "13"
           },
           {
             "content": "G.O.A.T.",
@@ -1086,7 +1192,7 @@
             "eventId": "06ioq"
           },
           {
-            "content": "94.94"
+            "content": "94.98"
           },
           {
             "content": "100%"
@@ -1155,7 +1261,7 @@
           "urlName": "zack-wheeler",
           "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs01sb3_96_16.png",
           "scorerId": "01sb3",
-          "rank": 13,
+          "rank": 14,
           "posIdsNoFlex": [
             "017"
           ],
@@ -1174,7 +1280,7 @@
         },
         "cells": [
           {
-            "content": "13"
+            "content": "14"
           },
           {
             "content": "Coover's",
@@ -1259,7 +1365,7 @@
           "urlName": "chase-burns",
           "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05rb3_96_2.png",
           "scorerId": "05rb3",
-          "rank": 14,
+          "rank": 15,
           "posIdsNoFlex": [
             "017"
           ],
@@ -1278,7 +1384,7 @@
         },
         "cells": [
           {
-            "content": "14"
+            "content": "15"
           },
           {
             "content": "MLB?",
@@ -1293,7 +1399,7 @@
             "eventId": "06jls"
           },
           {
-            "content": "94.47"
+            "content": "94.44"
           },
           {
             "content": "97%"
@@ -1363,7 +1469,7 @@
           "urlName": "gavin-williams",
           "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05jp7_96_3.png",
           "scorerId": "05jp7",
-          "rank": 15,
+          "rank": 16,
           "posIdsNoFlex": [
             "017"
           ],
@@ -1382,7 +1488,7 @@
         },
         "cells": [
           {
-            "content": "15"
+            "content": "16"
           },
           {
             "content": "G.O.A.T.",
@@ -1466,7 +1572,7 @@
           "urlName": "cade-cavalli",
           "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05gef_96_4.png",
           "scorerId": "05gef",
-          "rank": 16,
+          "rank": 17,
           "posIdsNoFlex": [
             "017"
           ],
@@ -1485,7 +1591,7 @@
         },
         "cells": [
           {
-            "content": "16"
+            "content": "17"
           },
           {
             "content": "BATS",
@@ -1500,7 +1606,7 @@
             "eventId": "06j0r"
           },
           {
-            "content": "92.89"
+            "content": "92.86"
           },
           {
             "content": "97%"
@@ -1569,7 +1675,7 @@
           "urlName": "parker-messick",
           "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05tzn_96_2.png",
           "scorerId": "05tzn",
-          "rank": 17,
+          "rank": 18,
           "posIdsNoFlex": [
             "017"
           ],
@@ -1588,7 +1694,7 @@
         },
         "cells": [
           {
-            "content": "17"
+            "content": "18"
           },
           {
             "content": "G.O.A.T.",
@@ -1604,7 +1710,7 @@
             "eventId": "06j9a"
           },
           {
-            "content": "92.48"
+            "content": "92.52"
           },
           {
             "content": "99%"
@@ -1669,11 +1775,111 @@
       },
       {
         "scorer": {
+          "teamName": "Detroit/LA Dodgers",
+          "urlName": "tarik-skubal",
+          "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04ptt_96_10.png",
+          "scorerId": "04ptt",
+          "rank": 19,
+          "posIdsNoFlex": [
+            "017"
+          ],
+          "defaultPosId": "015",
+          "posShortNames": "SP",
+          "team": false,
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "017"
+          ],
+          "teamId": "10280",
+          "name": "Tarik Skubal",
+          "teamShortName": "DET/LAD",
+          "shortName": "T. Skubal"
+        },
+        "cells": [
+          {
+            "content": "19"
+          },
+          {
+            "content": "REL",
+            "toolTip": "REL REL",
+            "teamId": "7owlmroxmiytz3cs"
+          },
+          {
+            "content": "30"
+          },
+          {
+            "content": "LAD 5<br/>@SF 1 F",
+            "eventId": "06ioq"
+          },
+          {
+            "content": "92.26"
+          },
+          {
+            "content": "100%"
+          },
+          {
+            "content": "0%"
+          },
+          {
+            "content": "158.2"
+          },
+          {
+            "content": "2.72"
+          },
+          {
+            "content": "0.964"
+          },
+          {
+            "content": "186"
+          },
+          {
+            "content": "12"
+          },
+          {
+            "content": "0.0"
+          },
+          {
+            "content": "0"
+          },
+          {
+            "content": "0"
+          },
+          {
+            "content": "0"
+          },
+          {
+            "content": "0"
+          },
+          {
+            "content": "0"
+          },
+          {
+            "content": "0"
+          },
+          {
+            "content": "0"
+          },
+          {
+            "content": "26"
+          }
+        ],
+        "actions": [
+          {
+            "typeId": "5"
+          },
+          {
+            "typeId": "7"
+          }
+        ]
+      },
+      {
+        "scorer": {
           "teamName": "San Diego",
           "urlName": "adrian-morejon",
           "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs043ia_96_9.png",
           "scorerId": "043ia",
-          "rank": 18,
+          "rank": 20,
           "posIdsNoFlex": [
             "017"
           ],
@@ -1698,7 +1904,7 @@
         },
         "cells": [
           {
-            "content": "18"
+            "content": "20"
           },
           {
             "content": "WSW",
@@ -1713,7 +1919,7 @@
             "eventId": "06jpu"
           },
           {
-            "content": "92.24"
+            "content": "92.26"
           },
           {
             "content": "73%"
@@ -1779,111 +1985,11 @@
       },
       {
         "scorer": {
-          "teamName": "Detroit/LA Dodgers",
-          "urlName": "tarik-skubal",
-          "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04ptt_96_10.png",
-          "scorerId": "04ptt",
-          "rank": 19,
-          "posIdsNoFlex": [
-            "017"
-          ],
-          "defaultPosId": "015",
-          "posShortNames": "SP",
-          "team": false,
-          "rookie": false,
-          "minorsEligible": false,
-          "posIds": [
-            "017"
-          ],
-          "teamId": "10280",
-          "name": "Tarik Skubal",
-          "teamShortName": "DET/LAD",
-          "shortName": "T. Skubal"
-        },
-        "cells": [
-          {
-            "content": "19"
-          },
-          {
-            "content": "REL",
-            "toolTip": "REL REL",
-            "teamId": "7owlmroxmiytz3cs"
-          },
-          {
-            "content": "30"
-          },
-          {
-            "content": "LAD 5<br/>@SF 1 F",
-            "eventId": "06ioq"
-          },
-          {
-            "content": "92.23"
-          },
-          {
-            "content": "100%"
-          },
-          {
-            "content": "0%"
-          },
-          {
-            "content": "158.2"
-          },
-          {
-            "content": "2.72"
-          },
-          {
-            "content": "0.964"
-          },
-          {
-            "content": "186"
-          },
-          {
-            "content": "12"
-          },
-          {
-            "content": "0.0"
-          },
-          {
-            "content": "0"
-          },
-          {
-            "content": "0"
-          },
-          {
-            "content": "0"
-          },
-          {
-            "content": "0"
-          },
-          {
-            "content": "0"
-          },
-          {
-            "content": "0"
-          },
-          {
-            "content": "0"
-          },
-          {
-            "content": "26"
-          }
-        ],
-        "actions": [
-          {
-            "typeId": "5"
-          },
-          {
-            "typeId": "7"
-          }
-        ]
-      },
-      {
-        "scorer": {
           "teamName": "NY Yankees",
           "urlName": "david-bednar",
           "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04aqc_96_9.png",
           "scorerId": "04aqc",
-          "rank": 20,
+          "rank": 21,
           "posIdsNoFlex": [
             "017"
           ],
@@ -1902,7 +2008,7 @@
         },
         "cells": [
           {
-            "content": "20"
+            "content": "21"
           },
           {
             "content": "G.O.A.T.",
@@ -1916,7 +2022,7 @@
             "content": ""
           },
           {
-            "content": "92.18"
+            "content": "92.1"
           },
           {
             "content": "99%"
@@ -1965,110 +2071,6 @@
           },
           {
             "content": "64"
-          }
-        ],
-        "actions": [
-          {
-            "typeId": "4"
-          },
-          {
-            "typeId": "5"
-          },
-          {
-            "typeId": "7"
-          }
-        ]
-      },
-      {
-        "scorer": {
-          "teamName": "Toronto",
-          "urlName": "dylan-cease",
-          "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs03df2_96_10.png",
-          "scorerId": "03df2",
-          "rank": 21,
-          "posIdsNoFlex": [
-            "017"
-          ],
-          "defaultPosId": "015",
-          "posShortNames": "SP",
-          "team": false,
-          "rookie": false,
-          "minorsEligible": false,
-          "posIds": [
-            "017"
-          ],
-          "teamId": "10050",
-          "name": "Dylan Cease",
-          "teamShortName": "TOR",
-          "shortName": "D. Cease"
-        },
-        "cells": [
-          {
-            "content": "21"
-          },
-          {
-            "content": "WSW",
-            "toolTip": "William Street Wendy",
-            "teamId": "t3dy3k9imiytz3cs"
-          },
-          {
-            "content": "30"
-          },
-          {
-            "content": "CIN 1<br/>@TOR 5 F",
-            "eventId": "06jls"
-          },
-          {
-            "content": "91.85"
-          },
-          {
-            "content": "98%"
-          },
-          {
-            "gainColor": -1,
-            "content": "-1%"
-          },
-          {
-            "content": "169"
-          },
-          {
-            "content": "2.40"
-          },
-          {
-            "content": "1.101"
-          },
-          {
-            "content": "239"
-          },
-          {
-            "content": "11"
-          },
-          {
-            "content": "0.0"
-          },
-          {
-            "content": "0"
-          },
-          {
-            "content": "0"
-          },
-          {
-            "content": "0"
-          },
-          {
-            "content": "0"
-          },
-          {
-            "content": "0"
-          },
-          {
-            "content": "0"
-          },
-          {
-            "content": "0"
-          },
-          {
-            "content": "29"
           }
         ],
         "actions": [
@@ -2258,10 +2260,6 @@
           "id": "ALL"
         },
         {
-          "name": "Wed Dec 23",
-          "id": "2026-12-23"
-        },
-        {
           "name": "Thu Dec 24",
           "id": "2026-12-24"
         },
@@ -2376,6 +2374,10 @@
         {
           "name": "Thu Jan 21",
           "id": "2027-01-21"
+        },
+        {
+          "name": "Fri Jan 22",
+          "id": "2027-01-22"
         }
       ],
       "displayedSeasonOrProjections": [
@@ -3873,7 +3875,7 @@
           "scipId": "20#0170#-1",
           "sortType": "SCORING_CATEGORY",
           "name": "Hits",
-          "width": 1.5,
+          "width": 3.5,
           "shortName": "H",
           "key": "20#0170#-1",
           "maxWidth": 3.0
@@ -3884,7 +3886,7 @@
           "scipId": "20#0010#-1",
           "sortType": "SCORING_CATEGORY",
           "name": "At Bats",
-          "width": 2.5,
+          "width": 3.5,
           "shortName": "AB",
           "key": "20#0010#-1",
           "maxWidth": 3.0
@@ -3895,7 +3897,7 @@
           "scipId": "20#0330#-1",
           "sortType": "SCORING_CATEGORY",
           "name": "Runs Scored",
-          "width": 1.5,
+          "width": 2.5,
           "shortName": "R",
           "key": "20#0330#-1",
           "maxWidth": 2.0
@@ -3950,7 +3952,7 @@
           "scipId": "20#0100#-1",
           "sortType": "SCORING_CATEGORY",
           "name": "Games Played",
-          "width": 2.5,
+          "width": 3.5,
           "shortName": "GP",
           "key": "20#0100#-1",
           "maxWidth": 4.0

@@ -10,11 +10,99 @@
     "statsTable": [
       {
         "scorer": {
+          "teamName": "LA Dodgers",
+          "urlName": "shohei-ohtani",
+          "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs02yc4_96_13.png",
+          "scorerId": "02yc4",
+          "rank": 1,
+          "posIdsNoFlex": [
+            "014",
+            "017"
+          ],
+          "defaultPosId": "015",
+          "posShortNames": "UT,SP",
+          "team": false,
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "014",
+            "017"
+          ],
+          "teamId": "10280",
+          "name": "Shohei Ohtani",
+          "teamShortName": "LAD",
+          "shortName": "S. Ohtani"
+        },
+        "multiPositions": "UT,P",
+        "cells": [
+          {
+            "content": "1"
+          },
+          {
+            "content": "WOO",
+            "toolTip": "The Ronnie Woo-Woos",
+            "teamId": "r7wbtddcmiytz3cs"
+          },
+          {
+            "content": "32"
+          },
+          {
+            "content": "LAD 5<br/>@SF 1 F",
+            "eventId": "06ioq"
+          },
+          {
+            "content": "151.7"
+          },
+          {
+            "content": "100%"
+          },
+          {
+            "content": "0%"
+          },
+          {
+            "content": "523"
+          },
+          {
+            "content": "89"
+          },
+          {
+            "content": "144"
+          },
+          {
+            "content": "30"
+          },
+          {
+            "content": "81"
+          },
+          {
+            "content": "11"
+          },
+          {
+            "content": ".275"
+          },
+          {
+            "content": "133"
+          }
+        ],
+        "actions": [
+          {
+            "typeId": "4"
+          },
+          {
+            "typeId": "5"
+          },
+          {
+            "typeId": "7"
+          }
+        ]
+      },
+      {
+        "scorer": {
           "teamName": "Chicago Cubs",
           "urlName": "pete-crow-armstrong",
           "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs051wv_96_3.png",
           "scorerId": "051wv",
-          "rank": 1,
+          "rank": 3,
           "posIdsNoFlex": [
             "012"
           ],
@@ -34,7 +122,7 @@
         },
         "cells": [
           {
-            "content": "1"
+            "content": "3"
           },
           {
             "content": "MLB?",
@@ -100,7 +188,7 @@
           "urlName": "cj-abrams",
           "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04qk8_96_8.png",
           "scorerId": "04qk8",
-          "rank": 24,
+          "rank": 25,
           "posIdsNoFlex": [
             "003",
             "005"
@@ -124,7 +212,7 @@
         "multiPositions": "2B,SS",
         "cells": [
           {
-            "content": "24"
+            "content": "25"
           },
           {
             "content": "G.O.A.T.",
@@ -139,7 +227,7 @@
             "eventId": "06j0r"
           },
           {
-            "content": "91.1"
+            "content": "91.07"
           },
           {
             "content": "100%"
@@ -170,94 +258,6 @@
           },
           {
             "content": "152"
-          }
-        ],
-        "actions": [
-          {
-            "typeId": "4"
-          },
-          {
-            "typeId": "5"
-          },
-          {
-            "typeId": "7"
-          }
-        ]
-      },
-      {
-        "scorer": {
-          "teamName": "LA Dodgers",
-          "urlName": "shohei-ohtani",
-          "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs02yc4_96_13.png",
-          "scorerId": "02yc4",
-          "rank": 29,
-          "posIdsNoFlex": [
-            "014",
-            "017"
-          ],
-          "defaultPosId": "015",
-          "posShortNames": "UT,SP",
-          "team": false,
-          "rookie": false,
-          "minorsEligible": false,
-          "posIds": [
-            "014",
-            "017"
-          ],
-          "teamId": "10280",
-          "name": "Shohei Ohtani",
-          "teamShortName": "LAD",
-          "shortName": "S. Ohtani"
-        },
-        "multiPositions": "UT,P",
-        "cells": [
-          {
-            "content": "29"
-          },
-          {
-            "content": "WOO",
-            "toolTip": "The Ronnie Woo-Woos",
-            "teamId": "r7wbtddcmiytz3cs"
-          },
-          {
-            "content": "32"
-          },
-          {
-            "content": "LAD 5<br/>@SF 1 F",
-            "eventId": "06ioq"
-          },
-          {
-            "content": "89.89"
-          },
-          {
-            "content": "100%"
-          },
-          {
-            "content": "0%"
-          },
-          {
-            "content": "523"
-          },
-          {
-            "content": "89"
-          },
-          {
-            "content": "144"
-          },
-          {
-            "content": "30"
-          },
-          {
-            "content": "81"
-          },
-          {
-            "content": "11"
-          },
-          {
-            "content": ".275"
-          },
-          {
-            "content": "133"
           }
         ],
         "actions": [
@@ -317,7 +317,7 @@
             "eventId": "06kbs"
           },
           {
-            "content": "86.99"
+            "content": "86.96"
           },
           {
             "content": "99%"
@@ -497,7 +497,7 @@
             "eventId": "06jls"
           },
           {
-            "content": "86.22"
+            "content": "86.23"
           },
           {
             "content": "100%"
@@ -727,7 +727,7 @@
           "urlName": "jackson-merrill",
           "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05ua7_96_3.png",
           "scorerId": "05ua7",
-          "rank": 59,
+          "rank": 58,
           "posIdsNoFlex": [
             "012"
           ],
@@ -747,7 +747,7 @@
         },
         "cells": [
           {
-            "content": "59"
+            "content": "58"
           },
           {
             "content": "MLB?",
@@ -848,7 +848,7 @@
             "content": ""
           },
           {
-            "content": "82.47"
+            "content": "82.48"
           },
           {
             "content": "100%"
@@ -938,7 +938,7 @@
             "eventId": "06jls"
           },
           {
-            "content": "82.45"
+            "content": "82.46"
           },
           {
             "content": "99%"
@@ -1025,7 +1025,7 @@
             "eventId": "06k4g"
           },
           {
-            "content": "81.69"
+            "content": "81.66"
           },
           {
             "content": "100%"
@@ -1076,7 +1076,7 @@
           "urlName": "james-wood",
           "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05rat_96_3.png",
           "scorerId": "05rat",
-          "rank": 68,
+          "rank": 67,
           "posIdsNoFlex": [
             "012"
           ],
@@ -1096,7 +1096,7 @@
         },
         "cells": [
           {
-            "content": "68"
+            "content": "67"
           },
           {
             "content": "REL",
@@ -1111,7 +1111,7 @@
             "eventId": "06j0r"
           },
           {
-            "content": "81.2"
+            "content": "81.18"
           },
           {
             "content": "100%"
@@ -1281,7 +1281,7 @@
             "eventId": "06kej"
           },
           {
-            "content": "80.59"
+            "content": "80.6"
           },
           {
             "content": "100%"
@@ -1368,7 +1368,7 @@
             "eventId": "06j1p"
           },
           {
-            "content": "80.48"
+            "content": "80.49"
           },
           {
             "content": "100%"
@@ -1454,7 +1454,7 @@
             "eventId": "06kej"
           },
           {
-            "content": "79.43"
+            "content": "79.44"
           },
           {
             "content": "100%"
@@ -1540,7 +1540,7 @@
             "content": ""
           },
           {
-            "content": "78.66"
+            "content": "78.64"
           },
           {
             "content": "100%"
@@ -1591,7 +1591,7 @@
           "urlName": "matt-olson",
           "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs02mwm_96_15.png",
           "scorerId": "02mwm",
-          "rank": 85,
+          "rank": 84,
           "posIdsNoFlex": [
             "002"
           ],
@@ -1612,7 +1612,7 @@
         },
         "cells": [
           {
-            "content": "85"
+            "content": "84"
           },
           {
             "content": "BATS",
@@ -1627,7 +1627,7 @@
             "eventId": "06k7i"
           },
           {
-            "content": "78.34"
+            "content": "78.35"
           },
           {
             "content": "100%"
@@ -1712,7 +1712,7 @@
             "eventId": "06j1p"
           },
           {
-            "content": "78.1"
+            "content": "78.08"
           },
           {
             "content": "100%"
@@ -1932,10 +1932,6 @@
           "id": "ALL"
         },
         {
-          "name": "Wed Dec 23",
-          "id": "2026-12-23"
-        },
-        {
           "name": "Thu Dec 24",
           "id": "2026-12-24"
         },
@@ -2050,6 +2046,10 @@
         {
           "name": "Thu Jan 21",
           "id": "2027-01-21"
+        },
+        {
+          "name": "Fri Jan 22",
+          "id": "2027-01-22"
         }
       ],
       "displayedSeasonOrProjections": [
